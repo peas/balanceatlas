@@ -22,7 +22,7 @@ function Together(p:PieceProps) {
 }
 // Venue revision: longer room views, real practice, one exact-frame hold.
 const venueScenes=[
- {src:'dupla-reta',title:['ONDE SERÁ O','HANDSTAND FEST?'],subtitle:'Festival de parada de mãos',start:0,duration:5,rate:1},
+ {src:'dupla-reta',title:['ONDE SERÁ O','HANDSTAND FEST?'],subtitle:'Festival de parada de mãos',location:'Butantã · São Paulo',start:0,duration:5,rate:1},
  {src:'tour-fachada',title:['NO TRAPÉZIO','VOADOR.'],subtitle:'São Paulo · 16 a 18 de abril de 2027',start:5,duration:5.8,rate:.70},
  {src:'tour-vidro',title:['SALA DE VIDRO'],subtitle:'Luz natural e espaço para praticar.',start:10.8,duration:5.6,rate:.70},
  {src:'tour-palco',title:['PALCO'],subtitle:'Mais um espaço para o nosso encontro.',start:16.4,duration:5.6,rate:.70},
@@ -39,6 +39,7 @@ function VenueScene({scene,...p}:PieceProps & {scene:(typeof venueScenes)[number
  </div>
  <Headline lines={[...scene.title]} y={230} size={78} dark accentLine={-1}/>
  <Label y={250+scene.title.length*88} size={40} color={CHALK} style={{width:885}}>{scene.subtitle}</Label>
+ {'location' in scene && <Label y={495} size={48} color={CHALK}>{scene.location}</Label>}
  <BrandSeal x={65} y={1510} size={220}/>
  </Canvas>;
 }
@@ -121,3 +122,16 @@ export const PIECES: Piece[] = [
   { id: 'encontro', title: 'Três dias em São Paulo', format: 'Stories', description: 'Data, lugar e convite em três quadros. Sem barras falsas de story nem música embutida.', look: 'Cor natural suavizada', movement: 'A pintura entra uma vez. O selo resolve o último quadro.', slides: [slide('A data',StoryDate,4),slide('O lugar',StoryPlace,4),slide('O convite',StoryEnd,4)] },
   ...MORE_PIECES,
 ];
+
+// Separate action-led publishing cover, using the approved retouched photograph.
+export function VenueCover(p:PieceProps) {
+ const path='/festival/ig/fotos/paulo-gabriel-mural-limpo.webp';
+ return <Canvas {...p} dark signature={false}>
+ <Headline lines={['ONDE SERÁ O','HANDSTAND FEST?']} y={245} size={76} dark accentLine={-1}/>
+ <Label y={445} size={44} color={CHALK}>Festival de parada de mãos</Label>
+ <Label y={520} size={52} color={ACCENT}>Butantã · São Paulo</Label>
+ <Img src={getRemotionEnvironment().isPlayer?path:staticFile(path)} style={{position:'absolute',left:24,top:650,width:1032,height:970,objectFit:'contain',borderRadius:28}}/>
+ <Label y={1660} size={44} color={CHALK}>Trapézio Voador</Label>
+ <BrandSeal x={805} y={1640} size={190} still/>
+ </Canvas>;
+}

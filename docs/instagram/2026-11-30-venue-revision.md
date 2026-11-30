@@ -10,3 +10,10 @@ Export: `python3 scripts/festival_ready_posts.py --manifest src/festival/ig2/pro
 
 ## Follow-up approved
 Open directly on Paulo and Gabriel practicing, with “ONDE SERÁ O HANDSTAND FEST?” and the explanatory subtitle below. The facade answers the question next. The retouched 43 s still is now a reusable catalogue asset `paulo-gabriel-mural-limpo-20261130`; master under `design/fotos/`, web derivative under `public/festival/ig/fotos/`. Do not confuse its generative retouching with the unedited footage.
+
+## Publishing revision
+Paulo requested immediate location context and authorized publishing. Opening now says “Butantã · São Paulo” below the event definition. Separate `lugar-capa` composition uses the approved retouched mural photograph. Publication package: `local/festival/publicacao/2026-11-30-trapezio/`. Cover exported at 1080×1920; connected HF SVG composited at (805,1640), 190px, after the one-frame still omitted the animated seal. Cover composition duration corrected to allow its freeze frame.
+
+Music: existing licensed Hip Latin Jazz Groove, Alejandro Magaña (A. M.), Mixkit 112, source from 8s, -18 LUFS target, 0.4s/2.5s fades, AAC 192k. Silent master retained. Caption includes location, dates, event definition, invitation and music credit. Publication status/receipt belongs in `social/queue.yaml`. Fixed indentation of the existing Gabriel receipt so YAML reads all prior posts without losing its receipt.
+
+Published and verified: https://www.instagram.com/handstandfest/reel/DgXYJlgqtd5/ . Native Chrome uploader used after the legacy script could not find the renamed Post control.
