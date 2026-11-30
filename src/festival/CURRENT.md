@@ -99,3 +99,6 @@ Gabriel Agustin and Louisse Aldrigues. The teacher card on the home is now a 9:1
 
 ## Opening review and instructional pointers — 18 November 2026
 Opening Reel defines handstand first; the festival and Gabriel carousels use more concrete headlines. Post 10 is now wall distance (pending capture), distinct from the existing wall-entry post. Post 11 covers scapular movement in plank, not shoulder opening. Its complete source take precedes an explicitly labelled closer replay, a 2-second exact-frame pause with one ochre pointer, and resumed motion. The pointer identifies a visible region; it is not force direction, pose tracking or a measured angle. No generated anatomy for this technical demonstration. Clean masters remain unchanged.
+
+## Approved explanatory Reel format — 30 November 2026
+Paulo approved the venue Reel's alternating real scenes + concise explanation as a recurring option for locations, exercises and handstand shapes. Keep immediate context and action-led opening. For future examples, try ~1 extra second per scene when helpful; preserve real demonstration speed. Recipe and published reference: `ig2/README.md`, “Approved explanatory montage Reel”. Existing publication stays unchanged.

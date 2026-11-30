@@ -199,3 +199,11 @@ without altering registered video canvases; Gabriel profile is the preferred sta
 Typography implementation (14 November, approved): essential support copy uses 48 px as the starting
 size; small labels/counters remain secondary. Shorten copy/reposition rather than shrinking explanations.
 `festival_instagram_profile.mjs` writes the clean `grid-3x3-final.png` alongside the annotated grid study.
+
+## Approved explanatory montage Reel — 30 November 2026
+
+Paulo liked the published venue Reel: https://www.instagram.com/handstandfest/reel/DgXYJlgqtd5/ . Reuse this as ONE recurring format, alongside other formats, not a template for every post. Alternate real video scenes while explaining one concrete subject: where an event happens, how an exercise works, or a handstand shape/variation.
+
+Start with recognizable handstand/exercise action and a self-contained question or explanation. Give essential context immediately (for a venue: city and neighbourhood from the opening). Let each scene add information through short, readable copy. Keep the action large, the HF signature/ochre selective, and an optional single final freeze for the message. Use a clear action-led cover.
+
+For a future piece, try about ONE additional second per scene compared with this venue Reel (roughly 6–7 seconds instead of 5–6), when it improves observation and reading. This is an editorial preference to test, not a mandatory duration or platform rule. Extend the source cut or hold deliberately; preserve real exercise speed. Do not slow down a demonstration merely to fill the extra time. No change or re-export of the already published Reel requested.
