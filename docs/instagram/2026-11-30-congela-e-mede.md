@@ -74,3 +74,13 @@ agrees with the pacing notes already in `src/festival/ig2/README.md`.
 
 Reference only. Nothing in the editorial calendar depends on it. Before building it here, confirm with
 Paulo which piece would use it.
+
+## HF candidate review — 30 November 2026
+
+Editorial recommendation only, not a port or a change of schedule:
+
+1. **First pilot: Gabriel, tuck to straight** (`gabriel-transicoes-tela`, original `gabriel-img-3372`). Already planned; catalogue confirms a single full-body profile-view performer repeatedly moving from tuck to straight, not a press entry. Current edit plays 0–6 s and holds the straight at 6 s. Proposed revision: show a complete transition, pause in tuck for ~3 s with ONE hip-angle arc, resume, then pause in straight for ~3 s with the same definition and optionally a dashed prior position. Hook: “O que muda do tuck à reta?”. Extract/review pose on the source before choosing timestamps or values. Existing straight engraving does not substitute for a new exact tuck-frame illustration; review both against source. No target angle or right/wrong score.
+2. **Later: Paulo's ‘Parada não é imobilidade’**, source `paulo-20261125-parada-um-minuto`, already analysed. Compare two readable moments in the same hold and one metric. Do not turn detector jitter or 1–2 degrees into a physiological claim. Useful future piece, not a reason to reverse the decision to defer Paulo-led posts.
+3. **Later planned press: `natureza-deck-pike-reta`**. Potential shoulder/hip comparison, conditional on a useful side view, full visible landmarks and reliable tracking. Do not mistake image-plane shoulder angle for scapular motion or a universal correct press.
+
+Do not prioritize numbers for the next scapular-in-plank post: the present wrist–shoulder–hip angle does not measure scapular elevation/protraction. Its existing ochre pointer is more honest. Lateral exit is also better served by motion/path and an explanatory pause. Wall-distance comparison still needs its requested capture; the new effect cannot supply missing evidence.
