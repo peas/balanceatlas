@@ -84,3 +84,7 @@ Editorial recommendation only, not a port or a change of schedule:
 3. **Later planned press: `natureza-deck-pike-reta`**. Potential shoulder/hip comparison, conditional on a useful side view, full visible landmarks and reliable tracking. Do not mistake image-plane shoulder angle for scapular motion or a universal correct press.
 
 Do not prioritize numbers for the next scapular-in-plank post: the present wrist–shoulder–hip angle does not measure scapular elevation/protraction. Its existing ochre pointer is more honest. Lateral exit is also better served by motion/path and an explanatory pause. Wall-distance comparison still needs its requested capture; the new effect cannot supply missing evidence.
+
+## First HF preview implemented
+
+On Paulo's request, `gabriel-congela-mede` now renders a 14s local preview with two source-frame illustrations and hip-angle overlays, 3.5s holds including paint transitions, original-speed motion and no camera pan. This is a limited HF pilot, not the full rotacao engine port. Source/provenance and straight-knee low-confidence limitation: `design/handstandfest-arte/2026-11-30-congela-mede/README.md`. No publication/schedule change. Technical approval pending.

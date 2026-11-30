@@ -1,0 +1,62 @@
+{
+  "crop": {
+    "x": 120,
+    "y": 220,
+    "w": 480,
+    "h": 900
+  },
+  "holds": [
+    {
+      "time": 3.8,
+      "name": "TUCK",
+      "image": "tuck",
+      "points": [
+        [
+          216.096,
+          600.3520000000001
+        ],
+        [
+          233.736,
+          409.76
+        ],
+        [
+          115.512,
+          380.06399999999996
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        0.707
+      ],
+      "angle": 98.81221045505748,
+      "review": "Source-image visual review. Straight knee below automatic confidence threshold; approximate landmark placement only, not validated measurement."
+    },
+    {
+      "time": 5.9,
+      "name": "RETA",
+      "image": "straight",
+      "points": [
+        [
+          210.62400000000002,
+          598.432
+        ],
+        [
+          206.7,
+          402.4
+        ],
+        [
+          207.06,
+          272.60800000000006
+        ]
+      ],
+      "visibility": [
+        1,
+        1,
+        0.593
+      ],
+      "angle": 178.69433640254582,
+      "review": "Source-image visual review. Straight knee below automatic confidence threshold; approximate landmark placement only, not validated measurement."
+    }
+  ]
+}
