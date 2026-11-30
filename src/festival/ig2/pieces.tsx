@@ -2,7 +2,8 @@ import { OCHRE_PHOTOS } from './ochre-photos';
 import { APPROVED_ENGRAVINGS } from './engraving-pieces';
 // Copy and footage from ig/PECAS.md and the existing festival pages. No new event claims.
 import type { ComponentType } from 'react';
-import { Freeze, Sequence, useCurrentFrame } from 'remotion';
+import { Freeze, Sequence, useCurrentFrame, Html5Video, OffthreadVideo, Img, staticFile, getRemotionEnvironment, interpolate } from 'remotion';
+import { BrushStroke } from '../Brush';
 import { ART_PIECES } from './art-pieces';
 import { MORE_PIECES } from './more-pieces';
 import { Canvas, ShareClose, BrandSeal, VideoScene, EndCard, Facts, Headline, Label, Media, ACCENT, CHALK, STAGE, f, type PieceProps } from './kit';
@@ -19,12 +20,42 @@ function Together(p:PieceProps) {
   <Sequence from={f(14)} durationInFrames={f(3.5)}><EndCard {...p}/></Sequence>
  </>;
 }
-const rooms=[
- {src:'tour-fachada',title:['ONDE SERÁ O','HANDSTANDFEST?'],note:'FESTIVAL DE PARADA DE MÃO · SÃO PAULO',start:0,duration:3.8,look:'cor'},
- {src:'tour-vidro',title:['SALA DE VIDRO'],note:'PISO DE MADEIRA, LUZ NATURAL',start:3.8,duration:3.6,look:'cor'},
- {src:'tour-palco',title:['PALCO'],note:'PÉ-DIREITO DE 10 M',start:7.4,duration:3.6,look:'pb'},
+// Venue revision: longer room views, real practice, one exact-frame hold.
+const venueScenes=[
+ {src:'tour-fachada',title:['ONDE SERÁ O','HANDSTANDFEST?'],subtitle:'Festival de parada de mãos',start:0,duration:5.8,rate:.70},
+ {src:'tour-vidro',title:['SALA DE VIDRO'],subtitle:'Luz natural e espaço para praticar.',start:5.8,duration:5.6,rate:.70},
+ {src:'dupla-reta',title:['VAMOS PRATICAR','JUNTOS AQUI.'],subtitle:'Paulo e Gabriel no Trapézio Voador',start:11.4,duration:5,rate:1},
+ {src:'tour-palco',title:['PALCO'],subtitle:'Mais um espaço para o nosso encontro.',start:16.4,duration:5.6,rate:.70},
+ {src:'venue-mural-dupla',title:['E DO LADO','DE FORA…'],subtitle:'A prática também ocupa o pátio.',start:22,duration:5,rate:1,square:true},
 ] as const;
-function Venue(p:PieceProps){return <>{rooms.map(room=><Sequence key={room.src} from={f(room.start)} durationInFrames={f(room.duration)}><VideoScene {...p} src={room.src} lines={[...room.title]} note={room.note} look={room.look}/></Sequence>)}<Sequence from={f(11)} durationInFrames={f(3.5)}><EndCard {...p} cta="3 dias de aulas e encontros de parada de mão."/></Sequence></>;}
+function VenueScene({scene,...p}:PieceProps & {scene:(typeof venueScenes)[number]}) {
+ const Video=getRemotionEnvironment().isPlayer?Html5Video:OffthreadVideo;
+ const path=`/festival/ig/${scene.src}.mp4`;
+ const square='square' in scene;
+ return <Canvas {...p} dark signature={false}>
+ <div style={{position:'absolute',inset:24,overflow:'hidden',borderRadius:28}}>
+ <Video src={getRemotionEnvironment().isPlayer?path:staticFile(path)} playbackRate={scene.rate} muted style={{width:'100%',height:square?1100:'100%',top:square?490:0,position:'absolute',objectFit:square?'contain':'cover'}}/>
+ {!square&&<div style={{position:'absolute',inset:0,background:'linear-gradient(#08251ee8,transparent 47%,transparent 80%,#08251ea0)'}}/>}
+ </div>
+ <Headline lines={[...scene.title]} y={230} size={78} dark accentLine={-1}/>
+ <Label y={250+scene.title.length*88} size={40} color={CHALK} style={{width:885}}>{scene.subtitle}</Label>
+ <BrandSeal x={65} y={1510} size={220}/>
+ </Canvas>;
+}
+function VenueFreeze(p:PieceProps) {
+ const frame=useCurrentFrame(), reveal=interpolate(frame,[0,22],[0,1],{extrapolateLeft:'clamp',extrapolateRight:'clamp'});
+ const path='/festival/ig/venue-mural-freeze.jpg';
+ return <Canvas {...p} dark signature={false}>
+ <Img src={getRemotionEnvironment().isPlayer?path:staticFile(path)} style={{position:'absolute',left:24,top:510,width:1032,height:1100,objectFit:'contain',filter:`grayscale(${reveal}) contrast(${1+reveal*.15})`}}/>
+ <Headline lines={['VEM FICAR','DE PONTA-CABEÇA.']} y={230} size={72} dark accentLine={-1}/>
+ <Label y={430} size={38} color={CHALK}>Festival de parada de mãos</Label>
+ <BrushStroke color={ACCENT} style={{position:'absolute',left:55,top:1440,width:900,height:140,clipPath:`inset(0 ${(1-reveal)*100}% 0 0)`}}/>
+ <Label y={1470} size={40}>{QUANDO.toUpperCase()} · SÃO PAULO</Label>
+ <Label y={1640} size={36} color={CHALK}>Trapézio Voador · link na bio</Label>
+ <BrandSeal x={770} y={1720} size={180}/>
+ </Canvas>;
+}
+function Venue(p:PieceProps){return <>{venueScenes.map(scene=><Sequence key={scene.src} from={f(scene.start)} durationInFrames={f(scene.duration)}><VenueScene {...p} scene={scene}/></Sequence>)}<Sequence from={f(27)} durationInFrames={f(5)}><VenueFreeze {...p}/></Sequence></>;}
 function Line(p:PieceProps){const frame=useCurrentFrame();return <><Sequence durationInFrames={f(11)}><VideoScene {...p} src="mural-reta" side look="pb" lines={frame<f(5)?['PARECE','DIFÍCIL?']:['É MUITO MAIS','DO QUE','PARECE.']}/></Sequence><Sequence from={f(11)} durationInFrames={f(3.5)}><EndCard {...p} cta="Básico · intermediário · avançado"/></Sequence></>;}
 function Football(p:PieceProps){const frame=useCurrentFrame();return <><Sequence durationInFrames={f(10)}><VideoScene {...p} src="mural-reta" from={3.4} side lines={frame<f(5.5)?['GOSTA DE','FUTEBOL?']:['AQUI A MÃO','NÃO É FALTA.']}/></Sequence><Sequence from={f(10)} durationInFrames={f(3.5)}><EndCard {...p} cta="Vem fazer handstand!"/></Sequence></>;}
 function ClassCover(p: PieceProps) {
@@ -83,7 +114,7 @@ export const PIECES: Piece[] = [
   ...OCHRE_PHOTOS,
   ...ART_PIECES,
   { id: 'junto', title: 'Gente para treinar junto', format: 'Reel', description: 'O treino ocupa a imagem. Texto sobreposto com contraste, fora dos corpos.', look: 'Cor → P&B → cor', movement: 'Uma pincelada revela a palavra. Cortes entre câmeras e selo no encerramento.', slides: [slide('Treinar junto', Together, 17.5, 1920, [{label:'Abertura',frame:0},{label:'P&B',frame:f(6)},{label:'Encontro',frame:f(11)},{label:'Selo',frame:f(15.5)}])] },
-  { id: 'lugar', title: 'É aqui', format: 'Reel', description: 'Um passeio pelo Trapézio Voador com espaço para olhar a arquitetura.', look: 'Cor → cor → P&B', movement: 'Títulos assentados na mesma linha. O pincel aparece na abertura e no selo final.', slides: [slide('O lugar', Venue, 14.5, 1920, [{label:'Fachada',frame:24},{label:'Vidro',frame:f(5)},{label:'Palco',frame:f(8.5)},{label:'Selo',frame:f(12.5)}])] },
+  { id: 'lugar', title: 'É aqui', format: 'Reel', description: 'Fachada, salas e prática real de Paulo e Gabriel; encerramento congelado com data.', look: 'Cor natural → congelamento P&B', movement: 'Ambientes com mais tempo de leitura, prática na sala e no mural; uma pincelada no congelamento final.', slides: [slide('O lugar', Venue, 32, 1920, [{label:'Fachada',frame:24},{label:'Vidro',frame:f(7)},{label:'Prática',frame:f(13)},{label:'Congelamento',frame:f(29)}])] },
   { id: 'linha', title: 'É muito mais do que parece', format: 'Reel', description: 'Um plano sem corte para acompanhar o equilíbrio. Corpo inteiro em vídeo amplo; título em coluna lateral.', look: 'Preto e branco', movement: 'O gesto da pessoa faz o movimento. As frases ocupam a largura de leitura, fora do corpo.', slides: [slide('A linha', Line, 14.5, 1920, [{label:'Pergunta',frame:24},{label:'Resposta',frame:f(6)},{label:'Selo',frame:f(12.5)}])] },
   { id: 'futebol', title: 'Gosta de futebol?', format: 'Reel', description: 'A bola entra no treino e vira a piada: “Aqui a mão não é falta.” Uma versão bem-humorada do vídeo do mural.', look: 'Cor natural', movement: 'O plano segue sem corte até a descida. A resposta acompanha a entrada da bola; convite no fecho.', slides: [slide('Aqui a mão não é falta', Football, 13.5, 1920, [{label:'Pergunta',frame:0},{label:'A bola',frame:f(6.3)},{label:'Convite',frame:f(11)}])] },
   { id: 'turma', title: 'Qual é a sua turma?', format: 'Carrossel', description: 'Cinco lâminas. A segunda também funciona como capa e a informação fica fora da foto.', look: 'Cor com P&B pontual', movement: 'Leitura calma, uma palavra marcada e fechamento com o círculo de pincel.', slides: [slide('Capa',ClassCover,4,1440),slide('A pergunta',ClassQuestion,4,1440),slide('Básico',Basic,5,1440),slide('Inter e avançado',Advanced,5,1440),slide('Encontro',ClassEnd,4,1440)] },
