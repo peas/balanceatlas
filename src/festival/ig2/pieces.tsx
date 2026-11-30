@@ -22,9 +22,9 @@ function Together(p:PieceProps) {
 }
 // Venue revision: longer room views, real practice, one exact-frame hold.
 const venueScenes=[
- {src:'tour-fachada',title:['ONDE SERÁ O','HANDSTANDFEST?'],subtitle:'Festival de parada de mãos',start:0,duration:5.8,rate:.70},
- {src:'tour-vidro',title:['SALA DE VIDRO'],subtitle:'Luz natural e espaço para praticar.',start:5.8,duration:5.6,rate:.70},
- {src:'dupla-reta',title:['VAMOS PRATICAR','JUNTOS AQUI.'],subtitle:'Paulo e Gabriel no Trapézio Voador',start:11.4,duration:5,rate:1},
+ {src:'dupla-reta',title:['ONDE SERÁ O','HANDSTAND FEST?'],subtitle:'Festival de parada de mãos',start:0,duration:5,rate:1},
+ {src:'tour-fachada',title:['NO TRAPÉZIO','VOADOR.'],subtitle:'São Paulo · 16 a 18 de abril de 2027',start:5,duration:5.8,rate:.70},
+ {src:'tour-vidro',title:['SALA DE VIDRO'],subtitle:'Luz natural e espaço para praticar.',start:10.8,duration:5.6,rate:.70},
  {src:'tour-palco',title:['PALCO'],subtitle:'Mais um espaço para o nosso encontro.',start:16.4,duration:5.6,rate:.70},
  {src:'venue-mural-dupla',title:['E DO LADO','DE FORA…'],subtitle:'A prática também ocupa o pátio.',start:22,duration:5,rate:1,square:true},
 ] as const;
@@ -114,7 +114,7 @@ export const PIECES: Piece[] = [
   ...OCHRE_PHOTOS,
   ...ART_PIECES,
   { id: 'junto', title: 'Gente para treinar junto', format: 'Reel', description: 'O treino ocupa a imagem. Texto sobreposto com contraste, fora dos corpos.', look: 'Cor → P&B → cor', movement: 'Uma pincelada revela a palavra. Cortes entre câmeras e selo no encerramento.', slides: [slide('Treinar junto', Together, 17.5, 1920, [{label:'Abertura',frame:0},{label:'P&B',frame:f(6)},{label:'Encontro',frame:f(11)},{label:'Selo',frame:f(15.5)}])] },
-  { id: 'lugar', title: 'É aqui', format: 'Reel', description: 'Fachada, salas e prática real de Paulo e Gabriel; encerramento congelado com data.', look: 'Cor natural → congelamento P&B', movement: 'Ambientes com mais tempo de leitura, prática na sala e no mural; uma pincelada no congelamento final.', slides: [slide('O lugar', Venue, 32, 1920, [{label:'Fachada',frame:24},{label:'Vidro',frame:f(7)},{label:'Prática',frame:f(13)},{label:'Congelamento',frame:f(29)}])] },
+  { id: 'lugar', title: 'É aqui', format: 'Reel', description: 'Fachada, salas e prática real de Paulo e Gabriel; encerramento congelado com data.', look: 'Cor natural → congelamento P&B', movement: 'Ambientes com mais tempo de leitura, prática na sala e no mural; uma pincelada no congelamento final.', slides: [slide('O lugar', Venue, 32, 1920, [{label:'Prática e chamada',frame:24},{label:'Fachada',frame:f(7)},{label:'Vidro',frame:f(13)},{label:'Congelamento',frame:f(29)}])] },
   { id: 'linha', title: 'É muito mais do que parece', format: 'Reel', description: 'Um plano sem corte para acompanhar o equilíbrio. Corpo inteiro em vídeo amplo; título em coluna lateral.', look: 'Preto e branco', movement: 'O gesto da pessoa faz o movimento. As frases ocupam a largura de leitura, fora do corpo.', slides: [slide('A linha', Line, 14.5, 1920, [{label:'Pergunta',frame:24},{label:'Resposta',frame:f(6)},{label:'Selo',frame:f(12.5)}])] },
   { id: 'futebol', title: 'Gosta de futebol?', format: 'Reel', description: 'A bola entra no treino e vira a piada: “Aqui a mão não é falta.” Uma versão bem-humorada do vídeo do mural.', look: 'Cor natural', movement: 'O plano segue sem corte até a descida. A resposta acompanha a entrada da bola; convite no fecho.', slides: [slide('Aqui a mão não é falta', Football, 13.5, 1920, [{label:'Pergunta',frame:0},{label:'A bola',frame:f(6.3)},{label:'Convite',frame:f(11)}])] },
   { id: 'turma', title: 'Qual é a sua turma?', format: 'Carrossel', description: 'Cinco lâminas. A segunda também funciona como capa e a informação fica fora da foto.', look: 'Cor com P&B pontual', movement: 'Leitura calma, uma palavra marcada e fechamento com o círculo de pincel.', slides: [slide('Capa',ClassCover,4,1440),slide('A pergunta',ClassQuestion,4,1440),slide('Básico',Basic,5,1440),slide('Inter e avançado',Advanced,5,1440),slide('Encontro',ClassEnd,4,1440)] },

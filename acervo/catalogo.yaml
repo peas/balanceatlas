@@ -8245,3 +8245,25 @@
   analise: MediaPipe heavy, 15 amostras/s, sem suavização; esqueleto e ângulos 2D no Remotion, lado esquerdo fixo por maior visibilidade.
   revisao: Estudo de análise; interpretação técnica pendente do Gabriel, não publicado no Instagram.
   nota: 59,63 s é duração do arquivo, não certificação de hold. Original HDR privado; derivado SDR sem áudio e sem metadados de localização.
+
+- id: paulo-gabriel-mural-limpo-20261130
+  arquivo: design/fotos/trapezio-mural-2026-11-30/paulo-gabriel-mural-limpo.png
+  arquivo_web: public/festival/ig/fotos/paulo-gabriel-mural-limpo.webp
+  midia: imagem
+  tipo: foto-retocada
+  origem_catalogo_id: img-3173
+  origem_segundos: 43
+  data: 2026-11-04
+  editado_em: 2026-11-30
+  quem: [Paulo, Gabriel]
+  pessoas: 2
+  pessoas_em_handstand: 2
+  handstand: true
+  forma: [straddle, apoio-nos-dedos, escorpiao]
+  corpo: inteiro
+  local: trapezio-externo
+  resumo: Paulo transfere o apoio para um braço, com o outro estendido e dedos no chão; Gabriel ao lado em escorpião, diante do mural colorido do Trapézio Voador.
+  edicao: Remoção por IA da moça ao fundo e da lixeira, com reconstrução de detalhes; não é quadro documental intacto. Não usar para medir ângulos ou avaliar técnica.
+  uso_sugerido: [instagram, carrossel, site, local-do-evento, comunidade]
+  reutilizacao: Aprovada pelo Paulo em 30/11/2026; respeitar intervalo editorial entre usos próximos.
+  sha256: 3b05739fe1f7610ed3219e22407ec6f72797accf9b41884f1039bd17d1510be9
