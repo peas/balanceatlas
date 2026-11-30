@@ -459,6 +459,27 @@
       "sha256": "a469c42cee5fa44119209fd0e338cd6b60c6436e9f83b64d644b41398b3fa3de",
       "estado": "Preview only; source frame and generated outline visually reviewed; technical approval pending",
       "limites": "Generated anatomy differs from source. Measurements belong to photographed landmarks, never the illustration. Fixed crop 120,220,480,900 from upright 720x1280 proxy."
+    },
+    {
+      "id": "gravura-dupla-congela-observa-20261130",
+      "tipo": "figura-hachurada",
+      "fonte_catalogo_id": "pxl-20261104_183102030",
+      "fonte_segundos": 33.5,
+      "forma": "reta",
+      "pessoas": 2,
+      "quem": [
+        "Gabriel",
+        "Paulo"
+      ],
+      "handstand": true,
+      "arquivo_mestre": "design/handstandfest-arte/2026-11-30-dupla-freeze/engraving.png",
+      "arquivo_web": "public/festival/ig/congela-mede/dupla.webp",
+      "prompt": "design/handstandfest-arte/2026-11-30-dupla-freeze/prompt.txt",
+      "alpha": true,
+      "tinta_embutida": false,
+      "sha256": "f6b819dfee80826ec1727c61512c8d17174731fdb812ced08cb3092523464550",
+      "estado": "Requested preview; not yet approved",
+      "limites": "Illustration is interpretive. Skeleton manually traced on original; no numerical measurements."
     }
   ]
 }

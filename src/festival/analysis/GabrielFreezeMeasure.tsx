@@ -36,7 +36,7 @@ export function GabrielFreezeMeasure(){
  {pts.map(([x,y],i)=><circle key={i} cx={x} cy={y} r={10} fill="#dfab5b" stroke="#123d33" strokeWidth={4}/>)}
  </svg>}
  {h&&<div style={{position:'absolute',left:635,top:950,opacity:draw*paint,background:'#123d33ed',borderRadius:22,padding:'20px 22px',color:CHALK,fontFamily:'Space Mono',fontWeight:700}}><div style={{fontSize:27,color:ACCENT}}>QUADRIL</div><div style={{fontSize:76}}>≈{rounded}°</div></div>}
- <div style={{position:'absolute',left:60,top:1640,background:'#123d33',padding:'12px 18px',borderRadius:16}}><Label x={0} y={0} size={35} color={CHALK} style={{position:'relative'}}>Ombro · quadril · joelho</Label><div style={{fontFamily:'Space Mono',fontSize:28,color:'#dfab5b',marginTop:10}}>Ângulo estimado na imagem · prévia</div></div>
+ <div style={{position:'absolute',left:60,top:1640,background:'#123d33',padding:'12px 18px',borderRadius:16}}><Label x={0} y={0} size={35} color={CHALK} style={{position:'relative'}}>Ombro · quadril · joelho</Label><div style={{fontFamily:'Space Mono',fontSize:28,color:'#dfab5b',marginTop:10}}>Ângulos variam. Não são uma regra.</div></div>
  <BrandSeal x={820} y={1640} size={185}/>
  </Canvas>;
 }

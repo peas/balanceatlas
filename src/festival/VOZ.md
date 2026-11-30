@@ -81,3 +81,6 @@ Componente inicial reutilizável: `ig2/kit.tsx` → `ShareClose`. A assinatura f
 ## Reutilização do acervo (25/11/2026)
 
 Fotos e vídeos podem voltar depois de cerca de um mês da publicação anterior, especialmente nas lâminas internas de um carrossel, com capa diferente. Evitar repetição muito próxima; não aposentar uma boa imagem só porque já apareceu. Conferir a data do último uso da fonte, inclusive recortes e gravuras derivados, e variar o contexto editorial. Um mês é referência de espaçamento, não agendamento automático.
+
+## Ângulos não são regras (30/11/2026)
+Ao mostrar ângulos, explicar que variam entre pessoas, formas e tentativas. Não transformar uma medida em padrão ideal ou nota de execução. Exemplo: “Os ângulos variam. Aqui estamos observando esta tentativa, não definindo uma regra.” No congela com esqueleto, os números são opcionais: observar o movimento pode ser o assunto, sem comparação de certo e errado.

@@ -102,3 +102,7 @@ Paulo prefers the +30% zoom impulse to the subtle zoom. He dislikes the apparent
 For the next iteration, register each pose against the original hand contact points and a common floor baseline; preserve a shared scale/canvas rather than centering each silhouette by its bounding box. Keep real movement from the source, correcting only artificial drift. Check the sequence with camera motion disabled first. Then use the registered support midpoint as the zoom origin, with no lateral pan, and preserve camera-transform continuity across pose changes (avoid a sudden scale reset). Retain the single paint+zoom accent. Review hands at every cut and zoom peak before accepting the sequence.
 
 This is a recorded requirement for the next iteration; the current preview has not been realigned or rerendered in this notes-only pass.
+
+## Angles describe a frame, not a rule — Paulo, 30 November 2026
+
+Always explain in measurement posts that angles vary across people, shapes and attempts. Values are observations of that source image, not universal targets or correct/incorrect scores. Put the qualification in audience-facing copy/caption, not only internal notes. A shared practice freeze may show an illustrative skeleton and engraved figures without numbers; no need to turn every observation into a measurement.
