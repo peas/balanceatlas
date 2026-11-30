@@ -215,6 +215,8 @@ and the `.ig-*` CSS are unused but kept. Use these style names when talking to P
 "handstandlife": ideas for use (community hashtag vs. event hashtag, section name for between-editions content)
 were discussed on 11/11/2026; superseded by the approved #handstandlife practice/community use and future educational archive.
 
+**Congela e mede** (30 November 2026): a variant built in `~/paulo.com.br-render`, not here: the frozen frame becomes a figure and the measured angle is drawn over it. Paulo wants it available as an occasional way to vary the current pattern. What it is and what a port takes: `docs/instagram/2026-11-30-congela-e-mede.md`.
+
 
 ## Continuous engraving / prospective Handstand Life — 11 November 2026
 
