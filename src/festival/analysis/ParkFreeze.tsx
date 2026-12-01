@@ -1,6 +1,7 @@
 import React from 'react';
 import {Freeze,Img,OffthreadVideo,staticFile,useCurrentFrame,interpolate} from 'remotion';
 import {Canvas,BrandSeal,CHALK} from '../ig2/kit';
+import {ParkStage,ParkScene} from './ParkSeries';
 import {BrushStroke} from '../Brush';
 const ramp=(f:number,a:number,b:number)=>interpolate(f,[a,b],[0,1],{extrapolateLeft:'clamp',extrapolateRight:'clamp'});
 // Visible-side illustrative traces, manually checked on source at 6s. Hidden joints omitted.
@@ -12,7 +13,7 @@ export function ParkFreeze(){
  const bones=hold?ramp(t,3,17)*(1-ramp(t,30,45)):0;
  const s=1.5;
  return <Canvas palette="ocre" dark signature={false}>
- <div style={{position:'absolute',left:0,top:220,width:1080,height:1440,overflow:'hidden'}}>
+ <ParkStage>
  <Freeze frame={source}><OffthreadVideo src={staticFile('festival/ig/ig2-pernas-l.mp4')} muted style={{width:1080,height:1440}}/></Freeze>
  <div style={{position:'absolute',inset:0,opacity:art}}>
  <Img src={staticFile('festival/ig/congela-mede/parque-background.webp')} style={{position:'absolute',inset:0,width:'100%',height:'100%'}}/>
@@ -20,10 +21,10 @@ export function ParkFreeze(){
  <Img src={staticFile('festival/ig/congela-mede/parque-dupla.webp')} style={{position:'absolute',inset:0,width:'100%',height:'100%'}}/>
  </div>
  <svg width={1080} height={1440} style={{position:'absolute',inset:0,opacity:bones}}>{traces.map((pts,i)=><g key={i}><polyline points={pts.map(([x,y])=>`${x*s},${y*s}`).join(' ')} fill="none" stroke="#123d33" strokeWidth={11}/><polyline points={pts.map(([x,y])=>`${x*s},${y*s}`).join(' ')} fill="none" stroke={i<3?CHALK:'#dfab5b'} strokeWidth={5}/>{pts.map(([x,y],j)=><circle key={j} cx={x*s} cy={y*s} r={7} fill={i<3?CHALK:'#dfab5b'} stroke="#123d33" strokeWidth={2}/>)}</g>)}</svg>
- </div>
- <div style={{position:'absolute',left:55,top:65,color:CHALK,fontFamily:'Space Mono',fontSize:45,fontWeight:700,lineHeight:1.2}}>HANDSTAND E OS<br/>MOVIMENTOS DAS PERNAS</div>
- <div style={{position:'absolute',left:55,top:1680,width:750,color:CHALK,fontFamily:'Space Mono',fontWeight:700,fontSize:38,lineHeight:1.3}}>{hold?<>Cada corpo tem seu jeito.<br/>Ângulos variam, não são regras.</>:f>=330?<>Shapes: formas que ensinam<br/>e criam movimento.</>:<>Trocar a forma também é<br/>explorar o equilíbrio.</>}</div>
- {hold&&art<.1&&<div style={{position:'absolute',left:55,top:1810,color:'#dfab5b',fontFamily:'Space Mono',fontSize:24}}>Traçado ilustrativo, sem medir ângulos.</div>}
- <BrandSeal x={855} y={1680} size={175}/>
+ </ParkStage>
+ <ParkScene from={0} frames={180} lines={['PERNAS','QUE TROCAM','DE FORMA.']} body="Na parada de mão, mudar de forma também é treino."/>
+ <ParkScene from={180} frames={150} lines={['CADA CORPO','TEM O','SEU JEITO.']} body="Os ângulos variam entre pessoas e tentativas. Não são regras. O traçado é ilustrativo."/>
+ <ParkScene from={330} frames={210} lines={['ESSAS FORMAS','TÊM NOME:','SHAPES.']} body="HandstandFest é o festival de parada de mão: 16 a 18 de abril de 2027, em São Paulo."/>
+ <BrandSeal x={805} y={205} size={220}/>
  </Canvas>;
 }

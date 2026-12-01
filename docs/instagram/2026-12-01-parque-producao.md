@@ -11,3 +11,12 @@ Space these across other teachers/drills; do not publish all park assets back-to
 
 ## Agenda update
 Suggested week: Dec 1 legs/shapes + community Story; Dec 2 lateral exit; Dec 3 different ground; Dec 4 park press; Dec 5 scapula drill; Dec 6 attempts carousel. Wall-distance comparison remains pending filming after this block. Corrected publication history to include venue Reel posted Nov 30 (receipt already in social/queue.yaml). New date-preference storage key prevents old Nov 28 browser dates from silently shifting this plan. No posts scheduled or published by this update.
+
+## Revision the same day (Paulo's review)
+Paulo found the two park Reels hard to read and off the agreed pattern: the clip sat in a window between two green bands,
+with the title and copy in small Space Mono and the same title fixed for the whole video. Both were rebuilt and re-exported:
+the clip fills the width and blends into the canvas (`ParkStage`, scale 1.06; the bodies span 60% of the clip height, so a
+larger scale would push feet under the headline or hands under the copy), a large Archivo headline with one ochre brush
+changes by scene, body copy is 44 px over the ground, the 220 px seal sits top right, and the closing scene says what
+HandstandFest is. The press is now called **pike press** in the art, title and caption. Shared helpers `ParkStage` and
+`ParkScene` live in `src/festival/analysis/ParkSeries.tsx`. The carousel and the Story still use the earlier layout.

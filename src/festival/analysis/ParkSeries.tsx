@@ -1,13 +1,25 @@
 import React from 'react';
-import {Img,OffthreadVideo,staticFile,useCurrentFrame,Freeze} from 'remotion';
-import {Canvas,BrandSeal,CHALK} from '../ig2/kit';
+import {Img,OffthreadVideo,staticFile,useCurrentFrame,Freeze,Sequence} from 'remotion';
+import {Canvas,BrandSeal,CHALK,Headline,Label} from '../ig2/kit';
 import {BrushStroke} from '../Brush';
 const font='Space Mono';
 function Title({children}:React.PropsWithChildren){return <div style={{position:'absolute',top:70,left:55,right:55,color:CHALK,fontFamily:font,fontSize:47,fontWeight:700,lineHeight:1.2}}>{children}</div>}
 function Foot({children}:React.PropsWithChildren){return <div style={{position:'absolute',left:55,top:1645,width:755,color:CHALK,fontFamily:font,fontWeight:700,fontSize:36,lineHeight:1.3}}>{children}</div>}
+// Near-full frame (Paulo, 1/12/2026): the 3:4 clip fills the width and blends into the canvas instead of sitting between bands.
+// The bodies span 60% of the clip height, so this is the largest scale that keeps feet below the headline and hands above the copy.
+// Big Archivo headline with one ochre brush, readable body copy over the ground, text changing by scene.
+export const PARK_SCALE=1.06;
+export function ParkStage({children}:React.PropsWithChildren){return <><div style={{position:'absolute',left:-32,top:200,width:1080,height:1440,transform:`scale(${PARK_SCALE})`,transformOrigin:'0 0',overflow:'hidden'}}>{children}</div>
+<div style={{position:'absolute',inset:0,background:'linear-gradient(180deg,#123d33 0,#123d33 205px,rgba(18,61,51,.62) 330px,rgba(18,61,51,0) 540px,rgba(18,61,51,0) 1300px,rgba(18,61,51,.88) 1385px,#123d33 1580px)'}}/></>}
+export function ParkScene({from,frames,lines,body,size=70}:{from:number;frames:number;lines:string[];body:string;size?:number}){return <Sequence from={from} durationInFrames={frames} layout="none">
+<Headline lines={lines} y={228} size={size} width={720} dark/>
+<Label y={1378} size={44} color={CHALK} style={{width:950,lineHeight:1.25}}>{body}</Label></Sequence>}
 export function ParkPress(){const f=useCurrentFrame();return <Canvas palette="ocre" dark signature={false}>
-<div style={{position:'absolute',top:220,width:1080,height:1380,overflow:'hidden'}}><Freeze frame={Math.min(f,385)}><OffthreadVideo src={staticFile('festival/ig/ig2-press-parque.mp4')} muted style={{width:1080,height:1440,marginTop:-30}}/></Freeze></div>
-<Title>PRESS: A SUBIDA<br/>NA FORÇA</Title><Foot>{f<150?<>Sem salto: força, mobilidade<br/>e coordenação se encontram.</>:<>No HandstandFest, educativos<br/>e treinos para construir<br/>a tão sonhada subida.</>}</Foot><BrandSeal x={855} y={1660} size={175}/><BrushStroke color="#cb8b34" style={{position:'absolute',left:55,top:192,width:350,height:12}}/>
+<ParkStage><Freeze frame={Math.min(f,385)}><OffthreadVideo src={staticFile('festival/ig/ig2-press-parque.mp4')} muted style={{width:1080,height:1440}}/></Freeze></ParkStage>
+<ParkScene from={0} frames={150} lines={['PIKE PRESS:','A SUBIDA','NA FORÇA.']} body="É subir para a parada de mão sem salto."/>
+<ParkScene from={150} frames={235} lines={['FORÇA,','MOBILIDADE E','COORDENAÇÃO.']} body="As três se encontram nessa subida. Repare que ninguém pula."/>
+<ParkScene from={385} frames={95} lines={['QUER SUBIR','ASSIM?']} body="O HandstandFest, festival de parada de mão, tem educativos para o pike press. 16 a 18 de abril de 2027."/>
+<BrandSeal x={805} y={205} size={220}/>
 </Canvas>}
 export function ParkCommunity(){return <Canvas palette="ocre" dark signature={false}><div style={{position:'absolute',top:240,width:1080,height:1360,overflow:'hidden'}}><OffthreadVideo src={staticFile('festival/ig/parque-comunidade.mp4')} muted style={{width:1080,height:1440}}/></div><Title>O TREINO TAMBÉM<br/>É ENCONTRO.</Title><Foot>Onde você pratica?<br/>Conta a cidade e o lugar.<br/>Vamos mapear esses encontros.</Foot><BrandSeal x={855} y={1660} size={175}/><BrushStroke color="#cb8b34" style={{position:'absolute',left:55,top:201,width:530,height:13}}/></Canvas>}
 const cards=[
