@@ -2547,5 +2547,32 @@
         "frame": 384
       }
     ]
+  },
+  {
+    "id": "parque-pernas-congela",
+    "shots": [
+      {
+        "url": "/festival/ig/parque-agenda/parque-pernas-congela.webp",
+        "label": "Capa renderizada"
+      }
+    ]
+  },
+  {
+    "id": "parque-press",
+    "shots": [
+      {
+        "url": "/festival/ig/parque-agenda/parque-press.webp",
+        "label": "Capa renderizada"
+      }
+    ]
+  },
+  {
+    "id": "parque-comunidade",
+    "shots": [
+      {
+        "url": "/festival/ig/parque-agenda/parque-comunidade.webp",
+        "label": "Capa renderizada"
+      }
+    ]
   }
 ]

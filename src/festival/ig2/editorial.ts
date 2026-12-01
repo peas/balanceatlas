@@ -115,3 +115,13 @@ export const EDITORIAL: EditorialDay[] = [
  ...upcoming.filter(day=>!pauloLed(day)),
  ...upcoming.filter(pauloLed).map(day=>({...day,missing:'Adiado em 24/11: Paulo como protagonista fica para uma etapa posterior. '+day.missing})),
 ];
+
+// 1 December: park pair this week, with other themes between; no automatic posting.
+const parkDay=(piece:string,title:string,pillar:string,caption:string,story:string):EditorialDay=>({piece,title,pillar,caption:caption+'\n\n#handstand #handstandfest #handstandlife',hook:title,story,missing:'Renderizado. Revisar a legenda e, nas explicações técnicas, conferir com Gabriel antes de publicar.',format:piece==='parque-figuras'?'Carrossel':'Reel'});
+const legs=parkDay('parque-pernas-congela','Handstand e os movimentos das pernas','Prática','Shapes são as formas que exploramos na parada de mãos. Paulo e Gabriel alternam as pernas no parque: a transição também ensina. Os ângulos variam entre corpos e tentativas, não são regras.','Usar o Story renderizado “O treino também é encontro” e colher cidade e lugar de treino.');
+const press=parkDay('parque-press','Press: a subida na força','Prática','Press é subir sem salto, combinando força, mobilidade e coordenação. No HandstandFest, festival de parada de mãos, teremos educativos e treinos para construir essa subida. 16–18 de abril de 2027, São Paulo.','Compartilhar o Reel e perguntar qual parte da subida a pessoa quer entender.');
+const desired=[legs,'Saída em estrela','Handstand em outro chão',press,'Escápulas em prancha: empurrar o chão','Uma tentativa não conta o treino inteiro'];
+const selected=desired.map(x=>typeof x==='string'?EDITORIAL.find(d=>d.title===x):x).filter((x):x is EditorialDay=>Boolean(x));
+const selectedTitles=new Set(selected.map(d=>d.title));
+const remaining=EDITORIAL.filter(d=>!selectedTitles.has(d.title));
+EDITORIAL.splice(0,EDITORIAL.length,...selected,...remaining);

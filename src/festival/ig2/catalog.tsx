@@ -1,3 +1,5 @@
+import {ParkFreeze} from '../analysis/ParkFreeze';
+import {ParkPress,ParkCommunity,ParkCard} from '../analysis/ParkSeries';
 import { PRODUCTION_PIECES } from './production-pieces';
 import { LOUISSE_PIECES } from './louisse-pieces';
 import { OPENING_PIECES } from './opening-pieces';
@@ -48,7 +50,13 @@ const second: CatalogPiece[] = [...PRODUCTION_PIECES, ...LOUISSE_PIECES, ...OPEN
 const nature:CatalogPiece[]=NATURE_PIECES.map(p=>({...p,style:p.format==='Reel'?'congela':'tela-cheia'}));
 // Superseded visual experiments stay in source/history, not in the active publishing queue.
 export const RETIRED_PIECES = new Set(['linha','arte-freeze-amarelo','fotos-ocre','fotos-ocre-motion','olhar', ...SPOTLIGHT_PIECES.map(p => p.id)]);
-export const CATALOG: CatalogPiece[] = STYLES.flatMap((s) => [...first, ...second, ...nature].filter((p) => p.style === s.id && !RETIRED_PIECES.has(p.id)));
+const park:CatalogPiece[]=[
+{id:'parque-pernas-congela',title:'Handstand e os movimentos das pernas',format:'Reel',description:'Paulo e Gabriel alternam as pernas no parque; pausa com traçado ilustrativo, hachura e ocre.',movement:'18 segundos. Um congelamento, sem medir ângulos.',style:'congela',slides:[{name:'Pernas e shapes',component:ParkFreeze,seconds:18,height:1920,cover:270,cues:[]}]},
+{id:'parque-press',title:'Press: a subida na força',format:'Reel',description:'Paulo e Gabriel sobem em press no parque, com a entrada inteira em tempo real.',movement:'16 segundos; fecho sobre educativos e treinos no festival.',style:'tela-cheia',slides:[{name:'Press',component:ParkPress,seconds:16,height:1920,cover:120,cues:[]}]},
+{id:'parque-figuras',title:'O que muda no Handstand em diferentes figuras?',format:'Carrossel',description:'Distribuição do peso, ombros e transições em cinco imagens do parque.',movement:'Cinco slides; convite para compartilhar no último.',style:'tela-cheia',slides:[0,1,2,3,4].map(index=>({name:`Figura ${index+1}`,component:()=> <ParkCard index={index}/>,seconds:5,height:1440,cover:24,cues:[]}))},
+{id:'parque-comunidade',title:'O treino também é encontro',format:'Stories',description:'O abraço e a conversa de Paulo e Gabriel depois do treino.',movement:'7 segundos; convite para indicar cidade e lugar de treino.',style:'tela-cheia',slides:[{name:'Encontro',component:ParkCommunity,seconds:7,height:1920,cover:60,cues:[]}]}
+];
+export const CATALOG: CatalogPiece[] = [...park,...STYLES.flatMap((s) => [...first, ...second, ...nature].filter((p) => p.style === s.id && !RETIRED_PIECES.has(p.id)))];
 
 // One player per piece: a carousel or a story sequence plays as one composition, slide after slide, and the
 // slide names become jump buttons. Built once per piece (a new component on each render would restart the Player).

@@ -8,3 +8,6 @@ Rendered batch: `local/festival/prontos/2026-12-01-parque/`, manifest `src/festi
 4. **O treino também é encontro** — seven-second Story, IMG_2387 proxy 51–58s, cropped for the actual hug and conversation. “Onde você pratica? Conta a cidade e o lugar. Vamos mapear esses encontros.” No claim that a finished public directory exists.
 
 Space these across other teachers/drills; do not publish all park assets back-to-back. Related Story can accompany first Reel. Prepared content, not a publication receipt or a change to calendar dates.
+
+## Agenda update
+Suggested week: Dec 1 legs/shapes + community Story; Dec 2 lateral exit; Dec 3 different ground; Dec 4 park press; Dec 5 scapula drill; Dec 6 attempts carousel. Wall-distance comparison remains pending filming after this block. Corrected publication history to include venue Reel posted Nov 30 (receipt already in social/queue.yaml). New date-preference storage key prevents old Nov 28 browser dates from silently shifting this plan. No posts scheduled or published by this update.
