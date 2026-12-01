@@ -20,3 +20,11 @@ larger scale would push feet under the headline or hands under the copy), a larg
 changes by scene, body copy is 44 px over the ground, the 220 px seal sits top right, and the closing scene says what
 HandstandFest is. The press is now called **pike press** in the art, title and caption. Shared helpers `ParkStage` and
 `ParkScene` live in `src/festival/analysis/ParkSeries.tsx`. The carousel and the Story were rebuilt the same way right after (Paulo's go-ahead): the Story uses `ParkStage` and `ParkScene`; the carousel has a full-width photo, a 64 to 72 px Archivo headline with one brush, 44 px body copy, no logo on interior slides and the shared `ShareClose` as slide 5. Its copy lost the dash in the date and the mono-only titles.
+
+## Shape question closing (same day)
+Paulo asked for the legs Reel to end with a question instead of the usual sharing invitation: "Qual shape você está
+treinando?", with one engraved figure per shape (straddle/afastado, tuck/grupado, estrela, diamante) and "Conte nos
+comentários!". The Reel is now 20 s: the HandstandFest line holds for 4 s, then the question card for 5 s. Figures and
+provenance: `design/handstandfest-arte/2026-12-01-shapes/README.md`; component `analysis/ShapesAsk.tsx`.
+Paulo also said shapes and forms will be a frequent subject because people like them, next to the exercise series, of
+which he still has several to record. Recorded in `src/festival/CURRENT.md`.

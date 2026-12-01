@@ -102,3 +102,12 @@ Opening Reel defines handstand first; the festival and Gabriel carousels use mor
 
 ## Approved explanatory Reel format — 30 November 2026
 Paulo approved the venue Reel's alternating real scenes + concise explanation as a recurring option for locations, exercises and handstand shapes. Keep immediate context and action-led opening. For future examples, try ~1 extra second per scene when helpful; preserve real demonstration speed. Recipe and published reference: `ig2/README.md`, “Approved explanatory montage Reel”. Existing publication stays unchanged.
+
+## Recurring subjects (Paulo, 1 December 2026)
+
+Shapes and forms (straddle/afastado, tuck/grupado, estrela, diamante, reta, pike and others) are a recurring Instagram
+subject: Paulo says the audience likes them, so plan them often, next to the exercise series. Several exercises still
+wait for Paulo to record them (`ig2/capture-needs.json`). A shapes post may close with a question about the viewer's
+practice ("Qual shape você está treinando?", `analysis/ShapesAsk.tsx`) instead of the standard sharing invitation;
+carousels otherwise keep `ShareClose`. One engraved figure per shape lives in `public/festival/ig/arte/` and is indexed in
+`acervo/gravuras.json`; add a figure per new shape from a real photo, never an invented pose.

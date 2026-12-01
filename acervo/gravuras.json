@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-14",
+  "atualizado": "2026-12-01",
   "escopo": "Derivados artísticos; originais continuam em catalogo.yaml. Caminhos relativos à raiz do repositório.",
   "tinta": {
     "mestre": "public/festival/ig/arte/engraving-v1/brush-v7.svg",
@@ -496,6 +496,40 @@
       "tinta_embutida": false,
       "status": "previa",
       "notas": "Dupla sincronizada no parque. Fundo reconstruído em camada separada. Gravura ilustrativa, não usar para medidas anatômicas."
+    },
+    {
+      "id": "gravura-shape-diamante-20261201",
+      "tipo": "figura-hachurada",
+      "descricao": "Diamante de frente: joelhos abertos e pés unidos, camiseta e bermuda pretas; participante do retiro de São Paulo 2024.",
+      "fonte_catalogo_id": "photo-saopaulo-2024-82",
+      "fonte_manifesto": "design/handstandfest-arte/2026-12-01-shapes/README.md",
+      "handstand": true,
+      "pessoas": 1,
+      "forma": "diamante",
+      "arquivo_mestre": "design/handstandfest-arte/2026-12-01-shapes/diamante.png",
+      "arquivo_web": "public/festival/ig/arte/shapes-v1/diamante.webp",
+      "sha256_mestre": "b4888bb555e2e15fee0a0f57551cf7280f8b15543165c916d71802135cb51337",
+      "uso": [
+        "parque-pernas-congela (fecho: qual shape você está treinando?)"
+      ],
+      "revisao": "conferida visualmente contra a foto (mãos, pés, proporção); nome da forma pendente do Gabriel"
+    },
+    {
+      "id": "gravura-shape-estrela-20261201",
+      "tipo": "figura-hachurada",
+      "descricao": "Estrela de costas: pernas estendidas abertas em V, camiseta e bermuda pretas; Gabriel no parque (still ig2-estrela-aberta, recorte da esquerda).",
+      "fonte_catalogo_id": "img-2381",
+      "fonte_manifesto": "design/handstandfest-arte/2026-12-01-shapes/README.md",
+      "handstand": true,
+      "pessoas": 1,
+      "forma": "estrela",
+      "arquivo_mestre": "design/handstandfest-arte/2026-12-01-shapes/estrela.png",
+      "arquivo_web": "public/festival/ig/arte/shapes-v1/estrela.webp",
+      "sha256_mestre": "684f88840e1c47ddcc7cf102d02373a24a67af86f4d8f7e5bf62c6bdc0099657",
+      "uso": [
+        "parque-pernas-congela (fecho: qual shape você está treinando?)"
+      ],
+      "revisao": "conferida visualmente contra a foto (mãos, pés, proporção); nome da forma pendente do Gabriel"
     }
   ]
 }
