@@ -28,3 +28,9 @@ comentários!". The Reel is now 20 s: the HandstandFest line holds for 4 s, then
 provenance: `design/handstandfest-arte/2026-12-01-shapes/README.md`; component `analysis/ShapesAsk.tsx`.
 Paulo also said shapes and forms will be a frequent subject because people like them, next to the exercise series, of
 which he still has several to record. Recorded in `src/festival/CURRENT.md`.
+
+## Published (1 December)
+Paulo asked to show only straddle and tuck in the closing card and to name estrela and diamante in the text; their
+engravings stay in `public/festival/ig/arte/shapes-v1/` for later. He then authorized publishing. Live Reel:
+https://www.instagram.com/handstandfest/reel/DgaUeM3qWvU/ (20 s, Coffee or Tea embedded, separate cover, original crop).
+Receipt in `social/queue.yaml`; `publication-history.ts` updated. The community Story was not posted by this task.

@@ -1,6 +1,7 @@
-// Verified against the live @handstandfest profile on 27 November 2026.
+// Verified against the live @handstandfest profile on 27 November 2026; park legs Reel added 1 December 2026.
 // Dates use America/Sao_Paulo; never infer publication from a proposed calendar slot.
 export const PUBLISHED:Record<string,string>={
+ 'parque-pernas-congela':'https://www.instagram.com/handstandfest/reel/DgaUeM3qWvU/',
  'lugar':'https://www.instagram.com/handstandfest/reel/DgXYJlgqtd5/',
  'agustin-apresentacao':'https://www.instagram.com/p/DgP6taYJbhN/',
  'abertura-festival':'https://www.instagram.com/p/Df5ZSNbGLMs/',
@@ -11,6 +12,7 @@ export const PUBLISHED:Record<string,string>={
  'louisse-confirmada':'https://www.instagram.com/p/DgKjzW-JR4U/',
 };
 export const PUBLICATION_DATES:Record<string,string>={
+ 'parque-pernas-congela':'01/12',
  'lugar':'30/11',
  'agustin-apresentacao':'27/11',
  'abertura-festival':'Estreia', 'abertura-handstand':'Estreia',

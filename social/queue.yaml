@@ -218,5 +218,29 @@ posts:
           permalink and caption verified. Original crop, custom cleaned mural
           cover, Sound on. Embedded licensed music. Timestamp is observation
           time."
+      },
+    {
+        id: parque-pernas-congela,
+        video: local/festival/publicacao/2026-12-01-pernas/handstand-movimentos-das-pernas.mp4,
+        cover: local/festival/publicacao/2026-12-01-pernas/capa.jpg,
+        when: 2026-12-01 00:00,
+        caption: "Shapes são as formas que exploramos na parada de mãos. Paulo e Gabriel
+          alternam as pernas no parque: a transição também ensina. Os ângulos
+          variam entre corpos e tentativas, não são regras. E você, qual shape
+          está treinando? Straddle, tuck, estrela, diamante? Conte nos
+          comentários!
+
+
+          Música: Coffee or Tea, de Michael Ramir C., via Mixkit.
+
+
+          #handstand #handstandfest #handstandlife",
+        music: Coffee or Tea / Michael Ramir C. / Mixkit 1168; embedded audio from 12s,
+        posted_at: 2026-12-01T15:39:40.000Z,
+        url: https://www.instagram.com/handstandfest/reel/DgaUeM3qWvU/,
+        receipt_note: "Paulo authorized on 1 December (pode postar). Chrome native
+          uploader confirmed Your reel has been shared. Live permalink and
+          caption verified on the profile (9 posts). Original crop, separate
+          cover, Sound on, AI label left off. Timestamp is observation time."
       }
   ]
