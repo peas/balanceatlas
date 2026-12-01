@@ -21,8 +21,8 @@ export function ParkFreeze(){
  </div>
  <svg width={1080} height={1440} style={{position:'absolute',inset:0,opacity:bones}}>{traces.map((pts,i)=><g key={i}><polyline points={pts.map(([x,y])=>`${x*s},${y*s}`).join(' ')} fill="none" stroke="#123d33" strokeWidth={11}/><polyline points={pts.map(([x,y])=>`${x*s},${y*s}`).join(' ')} fill="none" stroke={i<3?CHALK:'#dfab5b'} strokeWidth={5}/>{pts.map(([x,y],j)=><circle key={j} cx={x*s} cy={y*s} r={7} fill={i<3?CHALK:'#dfab5b'} stroke="#123d33" strokeWidth={2}/>)}</g>)}</svg>
  </div>
- <div style={{position:'absolute',left:55,top:65,color:CHALK,fontFamily:'Space Mono',fontSize:45,fontWeight:700,lineHeight:1.2}}>CONSEGUE TROCAR AS PERNAS<br/>SEM PERDER O RITMO?</div>
- <div style={{position:'absolute',left:55,top:1680,width:750,color:CHALK,fontFamily:'Space Mono',fontWeight:700,fontSize:38,lineHeight:1.3}}>{hold?<>Cada corpo tem seu jeito.<br/>Ângulos variam, não são regras.</>:f>=330?<>Duas pessoas,<br/>um jogo de equilíbrio.</>:<>Paulo + Gabriel Agustin<br/>Parada de mãos no parque.</>}</div>
+ <div style={{position:'absolute',left:55,top:65,color:CHALK,fontFamily:'Space Mono',fontSize:45,fontWeight:700,lineHeight:1.2}}>HANDSTAND E OS<br/>MOVIMENTOS DAS PERNAS</div>
+ <div style={{position:'absolute',left:55,top:1680,width:750,color:CHALK,fontFamily:'Space Mono',fontWeight:700,fontSize:38,lineHeight:1.3}}>{hold?<>Cada corpo tem seu jeito.<br/>Ângulos variam, não são regras.</>:f>=330?<>Shapes: formas que ensinam<br/>e criam movimento.</>:<>Trocar a forma também é<br/>explorar o equilíbrio.</>}</div>
  {hold&&art<.1&&<div style={{position:'absolute',left:55,top:1810,color:'#dfab5b',fontFamily:'Space Mono',fontSize:24}}>Traçado ilustrativo, sem medir ângulos.</div>}
  <BrandSeal x={855} y={1680} size={175}/>
  </Canvas>;
