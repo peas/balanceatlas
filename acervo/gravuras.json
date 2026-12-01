@@ -480,6 +480,22 @@
       "sha256": "f6b819dfee80826ec1727c61512c8d17174731fdb812ced08cb3092523464550",
       "estado": "Requested preview; not yet approved",
       "limites": "Illustration is interpretive. Skeleton manually traced on original; no numerical measurements."
+    },
+    {
+      "id": "gravura-parque-pernas-dupla-20261201",
+      "origem": "img-2387",
+      "segundo_original": 29,
+      "quem": [
+        "Paulo",
+        "Gabriel Agustin"
+      ],
+      "pessoas": 2,
+      "arquivo": "public/festival/ig/congela-mede/parque-dupla.webp",
+      "mestre": "design/handstandfest-arte/2026-12-01-parque-freeze/engraving.png",
+      "prompt": "design/handstandfest-arte/2026-12-01-parque-freeze/prompt.txt",
+      "tinta_embutida": false,
+      "status": "previa",
+      "notas": "Dupla sincronizada no parque. Fundo reconstruído em camada separada. Gravura ilustrativa, não usar para medidas anatômicas."
     }
   ]
 }
