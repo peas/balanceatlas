@@ -19,4 +19,4 @@ the clip fills the width and blends into the canvas (`ParkStage`, scale 1.06; th
 larger scale would push feet under the headline or hands under the copy), a large Archivo headline with one ochre brush
 changes by scene, body copy is 44 px over the ground, the 220 px seal sits top right, and the closing scene says what
 HandstandFest is. The press is now called **pike press** in the art, title and caption. Shared helpers `ParkStage` and
-`ParkScene` live in `src/festival/analysis/ParkSeries.tsx`. The carousel and the Story still use the earlier layout.
+`ParkScene` live in `src/festival/analysis/ParkSeries.tsx`. The carousel and the Story were rebuilt the same way right after (Paulo's go-ahead): the Story uses `ParkStage` and `ParkScene`; the carousel has a full-width photo, a 64 to 72 px Archivo headline with one brush, 44 px body copy, no logo on interior slides and the shared `ShareClose` as slide 5. Its copy lost the dash in the date and the mono-only titles.
