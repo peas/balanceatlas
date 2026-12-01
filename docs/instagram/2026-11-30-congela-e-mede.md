@@ -1,7 +1,7 @@
 # "Congela e mede" (freeze and measure) — a Reel mechanism available to port
 
 Recorded 30 November 2026 at Paulo's request. **Not implemented in this repository.** It lives in
-`~/paulo.com.br-render` (local git, not on GitHub) and was built for Paulo's own one-arm analysis. This note
+`~/handstand` (private repo `peas/handstand`; until 1 December 2026 inside `~/paulo.com.br-render`) and was built for Paulo's own one-arm analysis. This note
 exists so an agent working on HandstandFest knows it exists, what it does and what a port would take.
 
 ## Why it matters here
@@ -27,7 +27,7 @@ teaching posts between events. It does not suit atmosphere, venue, group or anno
 5. The brush can sweep back and the footage continues (`volta`), so one clip can stop twice: the shape to
    keep, then the shape after it broke.
 
-## Where the code is (`~/paulo.com.br-render`)
+## Where the code is (`~/handstand`)
 
 | Piece | File | Role |
 |---|---|---|

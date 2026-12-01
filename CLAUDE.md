@@ -215,7 +215,9 @@ and the `.ig-*` CSS are unused but kept. Use these style names when talking to P
 "handstandlife": ideas for use (community hashtag vs. event hashtag, section name for between-editions content)
 were discussed on 11/11/2026; superseded by the approved #handstandlife practice/community use and future educational archive.
 
-**Congela e mede** (30 November 2026): a variant built in `~/paulo.com.br-render`, not here: the frozen frame becomes a figure and the measured angle is drawn over it. Paulo wants it available as an occasional way to vary the current pattern. What it is and what a port takes: `docs/instagram/2026-11-30-congela-e-mede.md`.
+**Handstand analyzer: its home is `~/handstand`** (private repo `peas/handstand`, since 1 December 2026; before that it was part of `~/paulo.com.br-render`). That repo is Paulo's personal handstand lab: pose extraction (MediaPipe heavy + RTMW), one-arm metrics, the 3D rotation chain, measured teaching figures (`scripts/onearm/figura.py` + JSON recipes), the "congela e mede" reel and the pages at lab.paulo.com.br/handstand/. When the festival needs an analysis feature or technique, look there first: playbook `~/handstand/docs/ANALISADOR.md`, session log `docs/ANALISADOR-DIARIO.md`, map in its `CLAUDE.md`. What lives here (`scripts/handstand/`, `docs/handstand-life/ANALISADOR.md`) is a port made on 25 November 2026; port more by copying and adapting, do not import across repos. That repo is in Portuguese and holds Paulo's own training data and third-party reference figures for personal use: none of that is festival material, and nothing from it is published under the HandstandFest brand without Paulo's OK.
+
+**Congela e mede** (30 November 2026): a variant built in `~/handstand` (see above), not here: the frozen frame becomes a figure and the measured angle is drawn over it. Paulo wants it available as an occasional way to vary the current pattern. What it is and what a port takes: `docs/instagram/2026-11-30-congela-e-mede.md`.
 
 
 ## Continuous engraving / prospective Handstand Life — 11 November 2026

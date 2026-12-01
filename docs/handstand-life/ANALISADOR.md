@@ -2,6 +2,8 @@
 
 Portado em 25/11/2026 de `~/paulo.com.br-render`, a pedido do Paulo, para análise e futuros posts. Código reutilizável agora no repositório do HF; não depende do frontend do projeto antigo.
 
+> Desde 01/12/2026 o analisador de origem mora em `~/handstand` (`peas/handstand`, privado), com playbook em `docs/ANALISADOR.md`. Recurso ou técnica nova: olhar lá primeiro e portar para cá.
+
 ## O que está disponível
 
 - `scripts/handstand/pose.py`: cópia adaptada do extrator MediaPipe Pose Landmarker; full/heavy, amostragem, suavização opcional, recorte e múltiplas pessoas. Origem: script homônimo de paulo.com.br-render. `--model-dir` configurável; rotação automática do OpenCV desativada para não aplicar a rotação duas vezes.
