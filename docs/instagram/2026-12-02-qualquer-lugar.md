@@ -11,4 +11,4 @@ Exports: `local/festival/prontos/2026-12-02-qualquer-lugar/`; composition `hands
 The uploader visibly displayed handstandfest, but after Share the verified post belonged to peas_progressions. Account/session changed during the workflow; exact cause not established. Instagram confirmed sharing. Incorrect destination URL:
 https://www.instagram.com/peas_progressions/p/DgdKE5Nm8TSEdPrfM7sWf5rERA0xIK_YsYiAOg0/
 
-Do not mark this as published on HandstandFest. Correction interrupted by concurrent user interaction in Chrome; asked user to leave browser free. Remove/archive accidental personal-account post and publish on verified @handstandfest, then save its receipt and move calendar start to 3 December. Refresh and verify active account before starting a fresh upload.
+Do not mark this as published on HandstandFest. Correction interrupted by concurrent user interaction in Chrome; asked user to leave browser free. User confirmed deleting the accidental personal-account post on 2 December. Publish on verified @handstandfest, then save its receipt and move calendar start to 3 December. Refresh and verify active account before starting a fresh upload.
