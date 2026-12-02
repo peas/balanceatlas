@@ -242,5 +242,21 @@ posts:
           uploader confirmed Your reel has been shared. Live permalink and
           caption verified on the profile (9 posts). Original crop, separate
           cover, Sound on, AI label left off. Timestamp is observation time."
+      },
+    {
+        id: handstand-qualquer-lugar,
+        images:
+          [
+            local/festival/prontos/2026-12-02-qualquer-lugar/01-handstand-qualquer-lugar-1.jpg,
+            local/festival/prontos/2026-12-02-qualquer-lugar/01-handstand-qualquer-lugar-2.jpg,
+            local/festival/prontos/2026-12-02-qualquer-lugar/01-handstand-qualquer-lugar-3.jpg,
+            local/festival/prontos/2026-12-02-qualquer-lugar/01-handstand-qualquer-lugar-4.jpg
+          ],
+        when: 2026-12-02 15:00,
+        posted_at: 2026-12-02T18:21:27.527Z,
+        url: https://www.instagram.com/handstandfest/p/DgdL2uSGB3p/,
+        receipt_note: "Published via isolated saved profile. Native sharing confirmation
+          and refreshed handstandfest profile verified. Four slides, original
+          ratio, no music."
       }
   ]

@@ -12,3 +12,7 @@ The uploader visibly displayed handstandfest, but after Share the verified post 
 https://www.instagram.com/peas_progressions/p/DgdKE5Nm8TSEdPrfM7sWf5rERA0xIK_YsYiAOg0/
 
 Do not mark this as published on HandstandFest. Correction interrupted by concurrent user interaction in Chrome; asked user to leave browser free. User confirmed deleting the accidental personal-account post on 2 December. Publish on verified @handstandfest, then save its receipt and move calendar start to 3 December. Refresh and verify active account before starting a fresh upload.
+
+## Correct publication confirmed
+
+Published through the isolated saved profile on 2 December 2026. Native Instagram confirmed sharing; refreshed @handstandfest profile showed 10 posts and the new carousel: https://www.instagram.com/handstandfest/p/DgdL2uSGB3p/. Four original-ratio slides, caption, no music. Calendar next slot is 3 December.
