@@ -497,3 +497,6 @@ Six compositions exported and linked from `/instagram/` and `/instagram/prontos/
 
 ### Gabriel introduction published (27 November 2026)
 Paulo authorized the next post. Published the four-image `agustin-apresentacao` carousel, original portrait crop, no music: https://www.instagram.com/p/DgP6taYJbhN/. Receipt in `social/queue.yaml`; publication history excludes it from future slots. Next proposed day is 28 November; wall-distance comparison remains pending filming.
+
+### Isolated Instagram session — 2 December 2026
+Always publish through the dedicated browser profile `social/.ig-profile/`, never Paulo's everyday Chrome session. Paulo explicitly requested the separate browser with its saved login. Verify the active account is @handstandfest before upload and again before Share; a stale composer label is insufficient. A 2 December attempt displayed handstandfest but posted to peas_progressions after the shared session changed; Paulo deleted that accidental post. Record success only after confirming the live post belongs to handstandfest.
