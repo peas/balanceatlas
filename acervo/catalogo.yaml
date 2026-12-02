@@ -8267,3 +8267,22 @@
   uso_sugerido: [instagram, carrossel, site, local-do-evento, comunidade]
   reutilizacao: Aprovada pelo Paulo em 30/11/2026; respeitar intervalo editorial entre usos próximos.
   sha256: 3b05739fe1f7610ed3219e22407ec6f72797accf9b41884f1039bd17d1510be9
+
+- id: paulo-sfx-recebido-20261202
+  arquivo: public/festival/ig/qualquer-lugar/paulo-sfx.png
+  quem: [Paulo]
+  local: São Francisco Xavier
+  tipo: foto
+  handstand: true
+  pessoas: 1
+  forma: reta
+  resumo: Paulo em parada de mãos junto à cachoeira; imagem e local fornecidos pelo usuário em 02/12/2026.
+
+- id: turma-tailandia-7eleven-2026
+  arquivo: public/festival/ig/qualquer-lugar/tailandia-7eleven.png
+  local: Tailândia, 7-Eleven
+  tipo: foto
+  handstand: true
+  pessoas: 5
+  forma: grupo-reta-variacoes
+  resumo: Cinco praticantes em destaque em frente ao 7-Eleven, no retiro do Yuval em 2026; há pessoas ao fundo. Contexto confirmado pelo usuário.
