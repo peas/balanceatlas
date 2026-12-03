@@ -106,3 +106,128 @@ Superseded historical snapshot, preserved on 14 November 2026. Do not use these 
   Hero and teacher cards are Remotion compositions (`src/festival/`, `@remotion/player` via `@astrojs/react`,
   `client:only`); clips are cut and graded by `scripts/festival_clips.sh`. Remotion packages pinned to one version.
 
+# Moved from CLAUDE.md on 3 December 2026
+
+Dated sections that lived in the always-loaded `CLAUDE.md`, moved here verbatim (nothing reworded). Live rules stay in
+`CLAUDE.md` and `src/festival/CURRENT.md`; read a section here when a task touches that decision's history.
+
+## Festival refinement — 10 November 2026
+
+Paulo approved a small hierarchy/decoration pass alongside the Instagram proposal: mobile hero now places date/city above the video; desktop hierarchy is retained. Removed the external bar behind the hero video, seal drop shadow, animated hero grain and noise texture in green fields. Keep the seal, one brush highlight and real photography as the identity. Remaining ideas (not implemented): explicit pause/offscreen handling for other video surfaces, editorial links, branded social preview image. Ticket destination now comes from SYMPLA in data.ts; verify external sales state before promotion.
+
+## Artistic festival studies — 10 November 2026
+
+**Reusable photo-to-engraving kit (11 November 2026):** `design/handstandfest-arte/2026-11-11-prompts/README.md` holds two reusable prompts (anatomical contour hatching + transparent extraction; separate brush composition), exact tested prompts, two approved photo-derived PNGs, source hashes and a native SVG compositor with oval/sweep/open-arc variants. Decoration may vary within the v07 bristle language; the HF seal itself stays fixed. Generative illustration is not the deterministic JS/FFmpeg filter and is not anatomy-exact; inspect fingers, proportions, alpha and residual coloured edges. Prefer selected stills or an exact freeze frame, not per-frame generation. Paulo will merge official home/home2 with another agent: the home merge remains separate. Approved applications now appear in handstand/about pages and the Instagram2 `gravuras-aprovadas` carousel via `EngravingArtwork.tsx` (optional independent paint). A single low-clutter bento photo gets an additional generated engraving; group photos remain photographic. Selective colour-scene + engraved-person and adjustable intermediate ochre paint studies are documented in the kit; they are not plain grayscale filters. Shared guidance is in the Instagram and Remotion playbooks.
+
+Shirt proposals 06–08 and three static art cards + two freeze/paint Reels now explore the engraving references supplied by Paulo (himself and Gabriel). Sources, exact built-in ImageGen prompts and regeneration: `design/handstandfest-arte/README.md`. Shared `ig2/art-pieces.tsx` keeps figure, v07 brush, orbit and text separate. Ochre is experimental; keep global green/yellow. Gallery now has 14 pieces / 27 previews. Print SVGs for these shirts contain raster engravings: do not call them entirely vector or press-ready. Render script supports `--still --frame` and uses explicit `bundle --out-dir`.
+
+## Alternative festival homepage — 10 November 2026
+
+`/festival/home2/` is the mixed art study, with `/ocre/`, `/amarelo/` and `/verde/` variants. `ArtHome.astro` shares event facts via `home-content.ts` with the original home; `ArtGesture.astro` reuses the engraved figures and v07 brush. Paulo liked the direction and requested recognizable bristles around invited teachers: textured underlays outside photos and short name highlights, with bodies unobscured. Keep utilities clean. The original home stays the default. Ochre is now approved: cream/ochre and deep-green/light-ochre are the two directions. `ArtStories.tsx` + `ArtStoryPlayer.tsx` restore silent autoplay sequences in the hero and teachers section, with progress, manual navigation/pause, viewport suspension and reduced-motion support. Selected clips freeze at 4 seconds, desaturate and receive the v07 brush/seal. Recipe in `design/handstandfest-arte/README.md`.
+
+**Ochre hero restoration (11 November 2026):** Paulo requested the original static engraved figures with anatomy-following hatching again. Only `/festival/home2/ocre/` restores the `ArtGesture` stag hero; the straddle illustration below and teacher stories remain. Do not replace these authored illustrations with the procedural engraving-filter experiment.
+
+## Instagram ochre experiment — 10 November 2026
+
+`/festival/instagram2/` defaults to the approved ochre/paper/green direction (`?paleta=original` compares the old yellow) to the live compositions, via a reversible toolbar selector and exportable `PieceProps.palette`. New `ochre-photos.tsx`: three P&B/ochre photo cards from existing img-2381 stills plus a separate animated-photo Reel. Current gallery: 17 pieces / 34 previews. CLI `--palette ocre` also colors closing seals; photo and freeze/paint MP4s are exported outside Git. Approved palette with larger previews and increased secondary typography; card 3 supplies the green contrast. Six pieces have Brazilian music suggestions and optional official YouTube listening embeds, separate from the silent compositions. Final music selection happens in Instagram; no recording or synchronization is bundled. See ig2/README.md and ig2/MUSICA.md.
+
+## Official home takes the home2/ocre art language — 11 November 2026
+
+Paulo and Gabriel chose the home2/ocre look for the official home and subpages, keeping the official copy and
+structure (hero title with the brushed HAND, ticker, teacher section unchanged). Added in `festival.css` (last
+block): `.moldura` = one v07 brush stroke behind a photo/video, outside the media so it never covers a body (hero
+video, teacher poster, lineup stories, "Quem faz" photo); `ArtGesture` straddle left of "Três dias treinando"
+(`.about` is now a two-column grid) and stag on the green tickets section (`.signup-art`, hidden under 900 px).
+Instagram pages already followed the ochre tokens. home2 stays online as a study. "handstandlife" (hashtag,
+maybe a domain instead of the dropped Handstand Lab) is an idea only; note in MARCA.md.
+
+## Continuous engraving / prospective Handstand Life — 11 November 2026
+
+`/festival/gravura-lab/` is Paulo's adjustable two-video study (noindex, not in navigation). Canonical implementation/recipe: `src/festival/engraving/README.md`; portable CPU RGBA engine, faster WebGL preview, CPU worker fallback, bounded local JSON presets, and tested Remotion `OffthreadVideo.onVideoFrame` adapter. Reuses `mural-reta`, `p-desce`, optional `j-press`; no raw footage added. Presets are drafts for Paulo to choose, not new brand defaults. Whole-video procedural hatching is an additional option for future narrated exercise demonstrations (“Handstand Life”, provisional name); keep voiceover/captions separate. It is not generated anatomical art or foreground segmentation. Shared visual guidance is in IMAGERY.md and the complementary global Instagram/Remotion playbooks.
+
+## Instagram editorial calendar — 12 November 2026
+
+`/festival/instagram/` now leads with a proposed 21-day community sequence (one feed post + supporting story),
+not the style comparison gallery. Canonical plan: `src/festival/ig2/editorial.ts`; rationale, sources, capture
+priorities and measurement: `ig2/ESTRATEGIA.md`. `EditorialCalendar.tsx` lists previews and honest production
+slots; start date is editable/local-only. `editorial-pieces.tsx` adds four ochre/engraving static pieces.
+Carousel slides are static and individually visible. Old Studio remains a secondary collapsed library.
+Paulo explicitly prioritizes niche community over virality. No automatic Instagram publishing; technical
+exercise copy/capture and professional portraits stay pending review. References are not festival guests.
+
+**Editorial image variety (12 November 2026):** Paulo found the fixed engraved straddle overused.
+`ig2/editorial-images.ts` now curates ten existing catalogue photos and maps candidates to calendar days.
+New static pieces/stories mix real group/class photos and varied single-person poses; the original engraving
+is a selective illustration, not a default story stamp. Pending exercise slots show contextual references
+and outstanding capture needs, never substitute a different movement as the demonstration. Future engraving
+candidates and exact catalogue IDs are recorded in `ig2/ESTRATEGIA.md`; no new AI engraving was generated
+in this pass. Preserve hands/feet and identify retreat imagery as archive, not future festival coverage.
+
+**Selected editorial engravings (12 November 2026, follow-up):** Paulo requested the saved hatching/extraction
+prompts on selected new photos. Two new ImageGen cutouts (Greece profile 11, Thailand diagonal 18) and the
+existing overhead straddle now illustrate calendar day 3; days 2/16 stories use diagonal/profile selectively.
+Separate optional v07 paint uses arc/oval/sweep and ochre/light-ochre tones; community photos stay natural.
+Exact prompts, source hashes, PNG masters and regeneration: `design/handstandfest-arte/2026-11-12-editorial/`.
+This supersedes the previous no-new-engraving status. Not a procedural video filter or anatomy measurement.
+
+**Gabriel batch (12 November 2026):** Nine supplied MOVs + eleven photos now share `acervo/catalogo.yaml`
+(IDs `gabriel-img-*`; 201 image records total). Raw copies/proxies/contact sheets stay under
+`local/festival/gabriel-2026-11-12/`. Import/export scripts: `festival_gabriel.py`, `festival_gabriel_publish.py`.
+Four selected sources power `ig2/gabriel-pieces.tsx`: two exact-frame freeze/P&B/ochre Reels (IMG_3372 at
+6 s and IMG_3377 at 10 s), natural IMG_7876 and a new transparent engraving from IMG_8751. Calendar days
+2/7/17/21; stories reuse native posts rather than unrelated art. Prompts, hashes, render recipes and limits:
+`design/handstandfest-arte/2026-11-12-gabriel/README.md`. Video brush masks retain the scene, not segmentation
+or generated anatomical hatching. No source audio in exports, no automated Instagram posting.
+
+## Instagram post-export refinement — 12 November 2026
+
+Paulo requested larger bodies/media and mostly question-led openings. Day 2 now tests
+`gabriel-transicoes-tela` (almost full frame, readable overlay, exact freeze without shrinking the video),
+with the previous layout visible alongside it. `gabriel-gravura-story` is a dedicated larger 9:16 static.
+Do not assume approval of all-full-screen layouts. Day 16 is the five-static-slide `ed-consistencia` carousel.
+`production-plan.ts` powers the page's filming checklist and future topics; `PESQUISA-CAPTACAO.md` contains
+Gabriel's filming brief and primary-source/Chrome research with dated, non-comparable HSF view counts.
+Use #handstandlife for practice/community and #handstandfest for the event; community copy invites people
+to help create/map training meetups and places, not a claim that a complete map exists. Story reposts are
+selective and contextual; the 2–3-day follow-up is an editorial test, not a Meta rule (ESTRATEGIA.md).
+`acervo/gravuras.json` is the separate reusable derived-art index (eight figures, two composites); raw
+sources remain in catalogo.yaml. Reuse independent figures/paint and retain honest review/provenance states.
+
+## Nature/pool media curation — 12 November 2026
+
+Reviewed the two new Downloads folders and standalone pool video (24 files, 23 unique sources). `acervo/catalogo.yaml` adds eight videos and four images; a fifth photo is the higher-resolution original of existing `photo-thailand-2026-56`. `acervo/lotes/natureza-2026-11-12.md` records the shortlist, omissions and nine original-timeline cuts; its JSON is the ingestion/deduplication manifest. `scripts/festival_curated_media.py` preserves accepted originals and makes local SDR cuts, photo derivatives and a gallery. Prefer the two water presses, waterfall pike and eleven-person pool photo for future Instagram variety. These are prepared source assets, not newly published posts; audio remains unreviewed. Full sources/cuts stay out of Git, public-web derivatives require normal optimization.
+
+## Nature/water Instagram pieces — 13 November 2026
+
+The 12 November curation has now become nine actual Reels plus three photo Stories, visible at the top of
+`/instagram/#natureza` (local route `/festival/instagram/`). Registry/copy/source timing: `ig2/natureza.json`;
+shared preview/export components: `natureza-pieces.tsx`; workflow: `ig2/NATUREZA.md`. Near-full footage, exact
+freeze, photographic P&B, ochre text highlight and large painted HF seal. Solo water press has lower text
+to leave feet visible; indoor pike photo has the seal on the right. Selected pool/deck cuts and Gabriel transitions now use registered anatomical engraving over the intact colour still, with independent v07 ochre at 65%; see `design/handstandfest-arte/2026-11-13-freezes/README.md`. No music.
+Web derivatives live in `public/festival/ig/natureza-v1/`; the initial export batch was stopped at Paulo’s request; review is page-only, and partial local exports predate engraving. Catalogue backlinks record actual composition use.
+
+## Festival navigation and footer — 13 November 2026
+
+The detailed three-day schedule now lives on `/festival/sobre/#grade`, after the event introduction tabs.
+The home keeps `#grade` as a short link to that section, preserving existing anchors; level cards stay on the home.
+Schedule data remains in `src/festival/home-content.ts`; the existing scoped tab handler serves both sets of tabs
+on Sobre independently. Paulo removed the “um projeto Balance Atlas” footer link across festival pages.
+
+## Persistent festival menu — 13 November 2026
+
+Public pages share one fixed FestNav rendered by FestLayout: Início / O evento / Handstand, active page underlined.
+Desktop also shows HF and the ticket CTA; mobile keeps only the three visible links, no hamburger.
+The old header menu and scroll-triggered duplicate were removed; body padding and anchor offsets reserve space.
+Study/editorial pages retain their existing stickyNav=false opt-out. The ticket footnote now links to Sobre
+with Paulo's shorter copy, without repeating the batch progression.
+
+## Instagram publication QA — 14 November 2026
+Separate full-resolution covers now accompany all 63 active catalogue pieces (`public/festival/ig/covers-v1/manifest.json`;
+PNG masters local). Calendar previews have approximate UI guides; exports keep them disabled. Fourteen exercise
+previews have safer text/seal placement and no internal production note burned into the artwork; their page
+still identifies Paulo's provisional demonstration. Editorial/biography support text is larger. Compare the
+same nine posts before/after at `/instagram/#antes-depois`; recipe `scripts/festival_grid_comparison.mjs`.
+This updates preview compositions and publishing assets, not actual Instagram posts or all previous MP4 exports.
+
+## Review and pinned opening — 17 November 2026
+`/instagram/recebidos/` now separates branded Remotion previews from source curation: three large frames, reversible crop simulation, explicit use/keep recommendations and exported local comments/zoom choices. Source masters stay untouched. `training-art-direction.ts` controls fixed per-cut framing and varied ochre/P&B/natural holds; chair exit has no added freeze. Calendar now starts with three proposed pinned briefs (18–20 November), then the interleaved agenda. See `docs/instagram/2026-11-17-pinned-opening.md`; briefs are pending production, not published or finished assets.
